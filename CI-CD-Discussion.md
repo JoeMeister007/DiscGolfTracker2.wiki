@@ -4,7 +4,7 @@ There seems to be no good way to deploy automatically to the CIQ Store, so even 
 # GitHub Actions
 The way this works is that we get a brand new VM on it, that already has docker. The workflows are defined in `.github\workflows\*.yaml`
 
-Inside each of these workflows, you can define the when the workflow is run, and what the steps are. 
+Inside each of these workflows, you can define when the workflow is run, and what the steps are. 
 
 # Our Use case
 We can run builds that clone and build the application, then fail the builds. It also runs the unit tests.
