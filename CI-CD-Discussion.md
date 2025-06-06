@@ -7,7 +7,7 @@ The way this works is that we get a brand new VM on it, that already has docker.
 Inside each of these workflows, you can define when the workflow is run, and what the steps are. 
 
 # Our Use case
-We can run builds that clone and build the application, then fail the builds if the application fails to build /or/ the unit tests have failures. It also runs the unit tests.
+We can run builds that clone and build the application, then fail the builds if the application fails to build _or_ the unit tests have failures. It also runs the unit tests.
 
 # CI Policy
 For all merges, we will require one successful build, on a watch of our choosing. For a build to be successful it should have successfully compiled and the unit tests run and passed.
